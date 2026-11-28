@@ -1,0 +1,62 @@
+{
+  "record_version": "0.1",
+  "batch_id": "EXAMPLE-0001",
+  "harvest_date": "2026-10-01",
+  "weight_kg": 120.5,
+  "plot": {
+    "boundary": [
+      [
+        7.4101,
+        7.6501
+      ],
+      [
+        7.4112,
+        7.6501
+      ],
+      [
+        7.4112,
+        7.6514
+      ],
+      [
+        7.4101,
+        7.6514
+      ]
+    ],
+    "capture": "gps_walk",
+    "typical_accuracy_m": 8
+  },
+  "history": [
+    {
+      "seq": 1,
+      "time": "2026-10-02T08:00:00Z",
+      "change": "created",
+      "by": "agent-01",
+      "data": {},
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "856720428826cb02ef27a42d2ce618072e59b2f172b764d7890afead36914856"
+    },
+    {
+      "seq": 2,
+      "time": "2026-10-03T09:30:00Z",
+      "change": "boundary_amended",
+      "by": "agent-01",
+      "data": {
+        "reason": "re-walked after GPS drift"
+      },
+      "prev_hash": "856720428826cb02ef27a42d2ce618072e59b2f172b764d7890afead36914856",
+      "hash": "857fd6c92203045bc3fcd9d7182abf5825e6dcb5447378613d8223d193ce166d"
+    },
+    {
+      "seq": 3,
+      "time": "2026-10-05T14:00:00Z",
+      "change": "checked",
+      "by": "reviewer-02",
+      "data": {
+        "note": "reviewed by a second person"
+      },
+      "prev_hash": "857fd6c92203045bc3fcd9d7182abf5825e6dcb5447378613d8223d193ce166d",
+      "hash": "d6078e5cfd13603498cc28bdcd67224c681e9539dff22b062e83eadc947ef4b6"
+    }
+  ],
+  "head_hash": "d6078e5cfd13603498cc28bdcd67224c681e9539dff22b062e83eadc947ef4b6"
+}
